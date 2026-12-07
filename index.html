@@ -6,8 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>facequest</title>
   </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+ <body>
+  <div id="app" style="text-align: center; font-family: sans-serif;">
+    <h1>FaceQuest - מסך בדיקה</h1>
+    <button id="startCameraBtn">הפעל מצלמה</button>
+    <p id="status">סטטוס: ממתין להפעלה...</p>
+    <video id="webcam" autoplay playsinline width="640" height="480" style="border: 2px solid #333; transform: scaleX(-1);"></video>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
 </html>
